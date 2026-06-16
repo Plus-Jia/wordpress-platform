@@ -1,0 +1,8 @@
+accessMode: minikube-port-forward
+baseDomain: ""
+urlScheme: http
+ingressClassName: ""
+nodeIp: ""
+portForwardHost: ""
+portForwardBindAddress: 0.0.0.0
+portForwardStartPort: 18080

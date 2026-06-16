@@ -1,0 +1,20 @@
+mariadb:
+    auth:
+        database: wordpress
+        password: wordpresspass-restore-test
+        rootPassword: rootpass-restore-test
+        username: wordpress
+    enabled: true
+    primary:
+        persistence:
+            enabled: true
+            size: 5Gi
+persistence:
+    enabled: true
+    size: 5Gi
+service:
+    type: NodePort
+wordpressBlogName: Restore Test
+wordpressEmail: admin@example.com
+wordpressPassword: admin123456
+wordpressUsername: admin

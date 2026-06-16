@@ -1,0 +1,20 @@
+mariadb:
+    auth:
+        database: wordpress
+        password: wordpresspass-test2
+        rootPassword: rootpass-test2
+        username: wordpress
+    enabled: true
+    primary:
+        persistence:
+            enabled: true
+            size: 5Gi
+persistence:
+    enabled: true
+    size: 5Gi
+service:
+    type: NodePort
+wordpressBlogName: pppp
+wordpressEmail: admin@example.com
+wordpressPassword: admin123456
+wordpressUsername: admin
